@@ -13,18 +13,13 @@ Founder and lead engineer at [KasiTek Labs](https://kasitek.co.za), an applied A
 
 ## Other projects
 
-- **KasiTek** — AI agents, business automation, and digital marketing platform.
-- **Stash** — Knowledge and productivity platform for humans and AI agents.
-- **The Architect** — Educational platform for system design, software engineering, and AI agent development.
-- **Krypt** — Multi-chain digital asset infrastructure.
+- [**KasiTek**](https://kasitek.co.za) — AI agents, business automation, and digital marketing platform.
+- [**Stash**](https://stash.kasitek.co.za) — Knowledge and productivity platform for humans and AI agents.
+- [**The Architect**](https://thearchitect.fun) — Educational platform for system design, software engineering, and AI agent development.
+- [**Krypt**](https://krypt.fun) — Multi-chain digital asset infrastructure.
 
 ## Areas of interest
 
 - AI systems and agent infrastructure
 - Distributed systems and architecture
 - Security and reliability
-
-## Elsewhere
-
-- [Personal website](https://enockchirima.me)
-- [X / Twitter](https://x.com/iamenochchirima)
