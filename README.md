@@ -6,8 +6,8 @@ Founder and lead engineer at [KasiTek Labs](https://kasitek.co.za), an applied A
 
 ## Open-source projects
 
-- [**Agent Runtime**](https://github.com/Kasitek-Labs/agent-runtime) — Lightweight runtime for AI agents and multi-agent systems.
-- [**Execution Engine**](https://github.com/Kasitek-Labs/execution-engine) — Durable execution, scheduling, and workload management.
+- [**KasiTek Runtime**](https://github.com/Kasitek-Labs/runtime) — Lightweight runtime for AI agents and multi-agent systems.
+- [**KasiTek Execution**](https://github.com/Kasitek-Labs/execution) — Durable execution, scheduling, and workload management.
 - [**KasiTek Agents**](https://github.com/Kasitek-Labs/agents) — Self-hostable platform for deploying, managing, and operating AI agents.
 - [**Evals**](https://github.com/Kasitek-Labs/evals) — Agent evaluation, regression testing, and performance analysis.
 
